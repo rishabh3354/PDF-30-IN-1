@@ -1,6 +1,6 @@
 name: pdf-30-in-1
 base: core22
-version: '2026.11.3'
+version: '2026.12.3'
 title: PDF 30-in-1 - PDF Editor & Converter
 summary: Edit, merge, split, compress and convert PDF files - offline PDF editor
 description: |
@@ -35,13 +35,13 @@ description: |
   **Why PDF 30-in-1**
   - Private: works offline, no file uploads, no sign-up and no e-mail needed
   - No watermarks on your files
-  - 19 languages, light and dark themes, touchscreen and pen support
+  - 17 languages, light and dark themes, touchscreen and pen support
   - Free plan: 3 tasks a day. PRO: unlimited, one-time payment, no subscription
   - OCR (Tesseract), PDF/A (Ghostscript) and Office conversions (LibreOffice) are included
 website: https://warlordsoftwares.com/apps/linux-apps/
 contact: https://warlordsoftwares.com/contact-us/
 issues: https://github.com/rishabh3354/PDF-30-IN-1/issues
-donation: https://paypal.me/TechRishabh/10
+donation: https://www.paypal.com/paypalme/rishabh3354/5
 license: Proprietary
 grade: stable
 confinement: strict

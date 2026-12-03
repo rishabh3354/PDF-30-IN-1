@@ -27,8 +27,6 @@
 	<summary xml:lang="vi">Hơn 30 công cụ PDF hoạt động ngoại tuyến</summary>
 	<summary xml:lang="hi">ऑफ़लाइन चलने वाले 30+ PDF टूल</summary>
 	<summary xml:lang="ja">オフラインで使える 30 以上の PDF ツール</summary>
-	<summary xml:lang="ko">오프라인에서 쓰는 30가지 이상의 PDF 도구</summary>
-	<summary xml:lang="zh_CN">30 多款离线可用的 PDF 工具</summary>
 	<summary xml:lang="th">เครื่องมือ PDF กว่า 30 อย่างที่ใช้งานแบบออฟไลน์ได้</summary>
 	<summary xml:lang="ar">أكثر من 30 أداة PDF تعمل دون اتصال</summary>
 	<description>
@@ -48,8 +46,6 @@
 		<p xml:lang="vi">PDF 30-in-1 là trình chỉnh sửa và chuyển đổi PDF tất cả trong một. Gộp, tách, nén và chuyển đổi tệp PDF, sửa văn bản PDF, điền biểu mẫu và ký PDF: 30+ công cụ PDF trong một ứng dụng máy tính. Tệp của bạn được xử lý trên máy tính này và không bao giờ được tải lên.</p>
 		<p xml:lang="hi">PDF 30-in-1 एक ऑल-इन-वन PDF एडिटर और कन्वर्टर है। PDF फ़ाइलें जोड़ें, अलग करें, कंप्रेस करें और बदलें, PDF का टेक्स्ट संपादित करें, फ़ॉर्म भरें और PDF पर साइन करें – एक ही डेस्कटॉप ऐप में 30+ PDF टूल। आपकी फ़ाइलें इसी कंप्यूटर पर प्रोसेस होती हैं और कभी अपलोड नहीं होतीं।</p>
 		<p xml:lang="ja">PDF 30-in-1 はオールインワンの PDF 編集・変換アプリです。PDF ファイルの結合・分割・圧縮・変換、PDF のテキスト編集、フォーム入力、PDF への署名ができる 30+ の PDF ツールを 1 つのデスクトップアプリにまとめました。ファイルはこのコンピューター上で処理され、アップロードされることはありません。</p>
-		<p xml:lang="ko">PDF 30-in-1은 올인원 PDF 편집기 겸 변환기입니다. PDF 파일 병합, 분할, 압축, 변환, PDF 텍스트 편집, 양식 작성, PDF 서명까지 30+ 가지 PDF 도구를 하나의 데스크톱 앱에 담았습니다. 파일은 이 컴퓨터에서 처리되며 업로드되지 않습니다.</p>
-		<p xml:lang="zh_CN">PDF 30-in-1 是一款一体化的 PDF 编辑器和转换器。合并、拆分、压缩和转换 PDF 文件，编辑 PDF 文字，填写表单并签署 PDF——30+ 个 PDF 工具集于一个桌面应用。您的文件在这台电脑上处理，绝不会上传。</p>
 		<p xml:lang="th">PDF 30-in-1 คือโปรแกรมแก้ไขและแปลง PDF แบบครบในที่เดียว รวม แยก บีบอัด และแปลงไฟล์ PDF แก้ไขข้อความใน PDF กรอกฟอร์ม และเซ็น PDF — เครื่องมือ PDF 30+ อย่างในแอปเดสก์ท็อปเดียว ไฟล์ของคุณประมวลผลบนคอมพิวเตอร์เครื่องนี้และไม่ถูกอัปโหลด</p>
 		<p xml:lang="ar">PDF 30-in-1 محرر ومحوّل PDF متكامل. ادمج ملفات PDF وقسّمها واضغطها وحوّلها، وحرّر نص PDF، واملأ النماذج، ووقّع ملفات PDF - 30+ أداة PDF في تطبيق سطح مكتب واحد. تُعالَج ملفاتك على هذا الكمبيوتر ولا تُرفع أبدًا.</p>
 		<p>Organize PDF files</p>
@@ -82,7 +78,7 @@
 		<ul>
 			<li>Protect PDFs with a password (AES-256), unlock PDFs, compare two PDFs side by side</li>
 		</ul>
-		<p>Works offline, with no sign-up and no watermarks on your files. Available in 19 languages, with light and dark themes and touchscreen support. Free plan: 3 tasks a day; PRO removes the limits with a one-time payment.</p>
+		<p>Works offline, with no sign-up and no watermarks on your files. Available in 17 languages, with light and dark themes and touchscreen support. Free plan: 3 tasks a day; PRO removes the limits with a one-time payment.</p>
 	</description>
 	<launchable type="desktop-id">com.warlordsoftwares.pdf-30-in-1.desktop</launchable>
 	<categories>
@@ -162,7 +158,7 @@
 	<url type="vcs-browser">https://github.com/rishabh3354/PDF-30-IN-1</url>
 	<url type="bugtracker">https://github.com/rishabh3354/PDF-30-IN-1/issues</url>
 	<url type="contact">https://warlordsoftwares.com/contact-us/</url>
-	<url type="donation">https://paypal.me/TechRishabh/10</url>
+	<url type="donation">https://www.paypal.com/paypalme/rishabh3354/5</url>
 	<update_contact>contact@warlordsoftwares.com</update_contact>
 	<content_rating type="oars-1.1" />
 	<recommends>
@@ -174,6 +170,18 @@
 		<control>touch</control>
 	</supports>
 	<releases>
+		<release version="2026.12.3" date="2026-12-03">
+			<description>
+				<p>Edit PDF opens several files at once, each in its own tab, with copy and paste between them</p>
+				<p>Pin your favourite tools to the sidebar; every tool you’re working in is one click away, with a red dot, and can be closed with a right-click</p>
+				<p>Leaving a result screen keeps your work; choose a tool to open on start</p>
+				<p>Hide the side panels for a bigger page, and turn pages with the mouse wheel</p>
+				<p>A new file window with thumbnails and a preview, and a new colour picker with hex, RGB and an eyedropper</p>
+				<p>A redesigned Settings page; the window opens where you left it</p>
+				<p>Smaller download; 17 languages (Chinese and Korean removed)</p>
+				<p>Fixed a crash at start on older PCs, and problems with PDF/A, PDF to Word, page numbers and OCR on some files</p>
+			</description>
+		</release>
 		<release version="2026.11.3" date="2026-11-03">
 			<description>
 				<p>Fixed a crash in the editor when an annotation disappeared while it was being dragged</p>
